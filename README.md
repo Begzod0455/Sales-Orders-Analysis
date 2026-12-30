@@ -13,7 +13,10 @@ This project analyzes revenue performance across different product categories us
 - Data Analytics
 - Data Visualization
 ##  Dashboard Preview
-![Revenue by Product](Screenshots/Revenue_by_Product.png)
+### Overview
+![Dashboard Overview](overview.png)
+### Summary
+![Dashboard Summary](summary.png)
 ## 🔍 Key Insights
 - **Pizza:** Highest revenue, approximately 31,500.
 - **Side:** Second-highest revenue, approximately 4,700.
