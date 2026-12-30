@@ -12,10 +12,13 @@ This project analyzes revenue performance across different product categories us
 - Microsoft Excel 
 - Data Analytics
 - Data Visualization
+
 ##  Dashboard Preview
 ### Overview
+![Dashboard Overview](overview.png)
 ### Summary
-![Sales Orders Summary](RevenueByProduct-dashboard.png)
+![Dashboard Summary](summary.png)
+
 ---
 ## 🔍 Key Insights
 - **Pizza:** Highest revenue, approximately 31,500.
