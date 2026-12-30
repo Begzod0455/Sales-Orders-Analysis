@@ -9,13 +9,13 @@ This project analyzes revenue performance across different product categories us
 - Visualize business insights using Power BI.
 ##  Tools & Technologies
 - Microsoft Power BI
-- Microsoft Excel (if applicable)
+- Microsoft Excel 
 - Data Analytics
 - Data Visualization
 ##  Dashboard Preview
 ### Overview
 ### Summary
-![RevenuByProduct](RevenuByProduct.png)
+![Sales Orders Summary](RevenueByProduct.png)
 ---
 ## 🔍 Key Insights
 - **Pizza:** Highest revenue, approximately 31,500.
