@@ -21,9 +21,6 @@ This project analyzes revenue performance across different product categories us
 - **Dessert:** Lowest revenue, approximately 2,000.
 ##  Business Insights
 Pizza generates significantly more revenue than the other product categories. The business could explore promotions and product combinations to increase revenue from Drinks, Desserts, and Sides.
-##  Project Structure
-```text
-```
 ##  Conclusion
 This project demonstrates practical skills in data analytics, business intelligence, and data visualization using Microsoft Power BI.
 ##  Author
