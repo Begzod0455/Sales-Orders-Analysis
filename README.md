@@ -15,7 +15,7 @@ This project analyzes revenue performance across different product categories us
 
 ##  Dashboard Preview
 ## Overview
-![Dashboard Overview](overview.png)
+![Dashboard Overview](revenubyproduct.png)
 ## Summary
 ---
 ## 🔍 Key Insights
