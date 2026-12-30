@@ -15,7 +15,7 @@ This project analyzes revenue performance across different product categories us
 ##  Dashboard Preview
 ### Overview
 ### Summary
-![Sales Orders Summary](RevenueByProduct.png)
+![Sales Orders Summary](RevenueByProduct-dashboard.png)
 ---
 ## 🔍 Key Insights
 - **Pizza:** Highest revenue, approximately 31,500.
